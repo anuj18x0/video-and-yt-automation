@@ -1,0 +1,36 @@
+# Global ignores
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/*/__pycache__/
+backend/.env
+backend/env
+backend/credentials.json
+backend/youtube-client-secret.json
+backend/assets/audio/
+backend/assets/visuals/
+backend/assets/scripts/
+backend/assets/output/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.turbo/
+frontend/.vercel/
+
+# Compiled artifacts
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# IDE / tooling
+.vscode/
+.idea/
+*.swp

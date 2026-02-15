@@ -1,0 +1,10 @@
+google-cloud-aiplatform
+edge-tts
+requests
+python-dotenv
+google-api-python-client
+google_auth_oauthlib
+httplib2
+fastapi
+uvicorn[standard]
+faster-whisper

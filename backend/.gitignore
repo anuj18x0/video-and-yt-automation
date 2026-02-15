@@ -1,0 +1,8 @@
+env
+.env
+venv
+venv/
+pycache
+__pycache__
+credentials.json
+youtube-client-secret.json
