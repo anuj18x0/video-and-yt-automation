@@ -7,7 +7,7 @@ https://drive.google.com/file/d/1HO7vm5zDJC_sn-R3EiSofMUnFkwX2z-R/view?usp=shari
 ## Architecture
 
 ```
-astronova/
+Video and YT Automaion/
 ├─ backend/   # FastAPI, ffmpeg orchestration, Gemini, Edge TTS, Pexels, YouTube upload
 └─ frontend/  # Next.js App Router UI to trigger generation and uploads
 ```
