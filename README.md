@@ -1,3 +1,4 @@
+### © 2025 ARTH ARVIND. Licensed under MIT License. (github.com/anuj18x0)
 # Video and YT Automation
 
 AI-assisted video studio that turns a single topic into a narrated, captioned, stock-footage YouTube short and optionally uploads it directly. The repo is split into a FastAPI backend (pipeline + uploads) and a Next.js frontend (operator UI).
